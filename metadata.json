@@ -1,0 +1,6 @@
+{
+  "name": "AeroDrive",
+  "description": "AeroDrive - Premier Car Rental Booking & Fleet Management platform with dedicated Customer and Admin portals, peer-to-peer (P2P) host rentals, and live admin desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

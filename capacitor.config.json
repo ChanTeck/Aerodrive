@@ -1,0 +1,10 @@
+{
+  "appId": "com.aerodrive.app",
+  "appName": "AeroDrive",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

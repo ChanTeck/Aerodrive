@@ -1,0 +1,70 @@
+import { AppUserRecord } from '../types';
+
+export const INITIAL_USERS: AppUserRecord[] = [
+  // --- Admin Accounts (Random Admin Accounts in Database) ---
+  {
+    id: 'admin-safwan-7842',
+    name: 'Safwan Hakim (Chief Fleet Controller)',
+    email: 'admin.safwan@aerodrive.my',
+    password: 'AeroAdmin#7842',
+    role: 'admin',
+    adminLevel: 'Super Admin (Operations & Risk)',
+    phone: '+60 19-321 8842',
+    createdAt: '2024-01-01T00:00:00Z',
+  },
+  {
+    id: 'admin-farah-3918',
+    name: 'Farah Azman (Fleet Safety Inspector)',
+    email: 'farah.admin@aerodrive.my',
+    password: 'AeroAdmin#3918',
+    role: 'admin',
+    adminLevel: 'Fleet Operations Admin',
+    phone: '+60 12-441 3918',
+    createdAt: '2024-02-15T00:00:00Z',
+  },
+  {
+    id: 'admin-1',
+    name: 'AeroDrive Operations Admin',
+    email: 'admin@aerodrive.my',
+    password: 'admin123',
+    role: 'admin',
+    adminLevel: 'Super Admin',
+    phone: '+60 18-999 0000',
+    createdAt: '2024-01-01T00:00:00Z',
+  },
+
+  // --- Verified Registered Customer Accounts ---
+  {
+    id: 'cust-1',
+    name: 'Ahmad Faiz',
+    email: 'ahmad.faiz@example.com',
+    password: 'password123',
+    role: 'customer',
+    phone: '+60 12-345 6789',
+    ic: '950612-10-5431',
+    licenseNumber: 'D-882341',
+    createdAt: '2024-03-01T10:00:00Z',
+  },
+  {
+    id: 'cust-2',
+    name: 'Siti Nurhaliza',
+    email: 'siti.nur@example.com',
+    password: 'password123',
+    role: 'customer',
+    phone: '+60 17-882 1920',
+    ic: '980314-10-6712',
+    licenseNumber: 'D-772183',
+    createdAt: '2024-04-12T14:30:00Z',
+  },
+  {
+    id: 'cust-3',
+    name: 'David Chong (Host & Renter)',
+    email: 'david.chong88@gmail.com',
+    password: 'password123',
+    role: 'customer',
+    phone: '+60 12-998 3321',
+    ic: '920822-14-5509',
+    licenseNumber: 'D-619022',
+    createdAt: '2024-05-20T09:15:00Z',
+  },
+];
