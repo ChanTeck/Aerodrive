@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# AeroDrive
 
-# Run and deploy your AI Studio app
+AeroDrive is a car rental app for discovering vehicles, managing bookings, and connecting renters with hosts.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/53e9c9a3-f2e4-4255-bba1-38d3def130e6
+- Browse and filter available vehicles
+- View vehicle details and make bookings
+- Manage customer bookings and host listings
+- Admin tools for fleet and booking management
+- In-app chat and optional Supabase data sync
+- Android app powered by Capacitor
 
-## Run Locally
+## Run locally
 
-**Prerequisites:**  Node.js
+**Requirements:** Node.js and npm
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Vite prints the local development URL in the terminal.
+
+## Connect Supabase (optional)
+
+The app can use Supabase for persistent data. Add your project URL and anon key to a `.env` file using `.env.example` as a guide, or configure the connection in the app. Never put a Supabase service-role key or other private server key in this client app.
+
+## Run the Android app
+
+Build the web app and sync it to the Android project:
+
+```bash
+npm run build
+npx cap sync android
+```
+
+Then open the `android` folder in Android Studio and run the app on an emulator or device.
+
+## Tech stack
+
+React, TypeScript, Vite, Capacitor, and Supabase.
